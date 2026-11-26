@@ -1,13 +1,13 @@
 {
   "name": "PlayCode365",
   "short_name": "PlayCode365",
-  "description": "작은 스튜디오, 무한한 세계",
+  "description": "게임과 앱을 만듭니다.",
   "lang": "ko",
   "start_url": "/",
   "scope": "/",
   "display": "browser",
-  "background_color": "#07081a",
-  "theme_color": "#07081a",
+  "background_color": "#f6f5f1",
+  "theme_color": "#f6f5f1",
   "icons": [
     {
       "src": "/assets/brand/icon-192.png",

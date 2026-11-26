@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url><loc>https://playcode365.com/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://playcode365.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://playcode365.com/en/"/></url>
-<url><loc>https://playcode365.com/about/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://playcode365.com/about/"/><xhtml:link rel="alternate" hreflang="en" href="https://playcode365.com/en/about/"/></url>
 <url><loc>https://playcode365.com/news/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://playcode365.com/news/"/><xhtml:link rel="alternate" hreflang="en" href="https://playcode365.com/en/news/"/></url>
 <url><loc>https://playcode365.com/contact/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://playcode365.com/contact/"/><xhtml:link rel="alternate" hreflang="en" href="https://playcode365.com/en/contact/"/></url>
-<url><loc>https://playcode365.com/en/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://playcode365.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://playcode365.com/en/"/></url>
-<url><loc>https://playcode365.com/en/about/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://playcode365.com/about/"/><xhtml:link rel="alternate" hreflang="en" href="https://playcode365.com/en/about/"/></url>
 <url><loc>https://playcode365.com/en/news/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://playcode365.com/news/"/><xhtml:link rel="alternate" hreflang="en" href="https://playcode365.com/en/news/"/></url>
 <url><loc>https://playcode365.com/en/contact/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://playcode365.com/contact/"/><xhtml:link rel="alternate" hreflang="en" href="https://playcode365.com/en/contact/"/></url>
 <url><loc>https://playcode365.com/after-plan-b/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://playcode365.com/after-plan-b/"/><xhtml:link rel="alternate" hreflang="en" href="https://playcode365.com/en/after-plan-b/"/></url>
@@ -42,4 +38,8 @@
 <url><loc>https://playcode365.com/en/siren-defense/support/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://playcode365.com/siren-defense/support/"/><xhtml:link rel="alternate" hreflang="en" href="https://playcode365.com/en/siren-defense/support/"/></url>
 <url><loc>https://playcode365.com/en/siren-defense/delete-account/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://playcode365.com/siren-defense/delete-account/"/><xhtml:link rel="alternate" hreflang="en" href="https://playcode365.com/en/siren-defense/delete-account/"/></url>
 <url><loc>https://playcode365.com/en/siren-defense/credits/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://playcode365.com/siren-defense/credits/"/><xhtml:link rel="alternate" hreflang="en" href="https://playcode365.com/en/siren-defense/credits/"/></url>
+<url><loc>https://playcode365.com/about/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://playcode365.com/about/"/><xhtml:link rel="alternate" hreflang="en" href="https://playcode365.com/en/about/"/></url>
+<url><loc>https://playcode365.com/en/about/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://playcode365.com/about/"/><xhtml:link rel="alternate" hreflang="en" href="https://playcode365.com/en/about/"/></url>
+<url><loc>https://playcode365.com/en/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://playcode365.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://playcode365.com/en/"/></url>
+<url><loc>https://playcode365.com/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://playcode365.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://playcode365.com/en/"/></url>
 </urlset>

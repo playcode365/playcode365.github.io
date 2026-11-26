@@ -3,86 +3,125 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; img-src &#39;self&#39; data:; style-src &#39;self&#39; &#39;unsafe-inline&#39;; script-src &#39;self&#39;; connect-src &#39;self&#39;; form-action &#39;self&#39;; base-uri &#39;self&#39;; object-src &#39;none&#39;">
-<title>PlayCode365 — Small Studio, Infinite Worlds.</title>
-<meta name="description" content="We create worlds beyond imagination,
-
-bringing endless adventures to life.">
-<link rel="canonical" href="https://playcode365.com/en/"><link rel="alternate" hreflang="ko" href="https://playcode365.com/"><link rel="alternate" hreflang="en" href="https://playcode365.com/en/"><link rel="alternate" hreflang="x-default" href="https://playcode365.com/">
-<meta property="og:type" content="website"><meta property="og:site_name" content="PlayCode365"><meta property="og:title" content="PlayCode365 — Small Studio, Infinite Worlds."><meta property="og:description" content="We create worlds beyond imagination,
-
-bringing endless adventures to life."><meta property="og:locale" content="en_US"><meta property="og:url" content="https://playcode365.com/en/"><meta property="og:image" content="https://playcode365.com/assets/brand/playcode-logo.png"><meta name="twitter:image" content="https://playcode365.com/assets/brand/playcode-logo.png"><meta property="og:image:width" content="1254"><meta property="og:image:height" content="1254"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="PlayCode365 — Small Studio, Infinite Worlds.">
-<meta name="theme-color" content="#07081a" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f5f7fc" media="(prefers-color-scheme: light)">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
+<title>PlayCode365 — We make games and apps</title>
+<meta name="description" content="PlayCode365 is a small studio making mobile games and apps, including Siren Defense, Ad-Free Imposters and Mupple.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PlayCode365">
+<meta property="og:title" content="PlayCode365 — We make games and apps">
+<meta property="og:description" content="We made Siren Defense, Ad-Free Imposters and the budget app Mupple. We plan, build, ship and keep updating them ourselves.">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://playcode365.com/en/">
+<meta property="og:image" content="https://playcode365.com/assets/brand/playcode-logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141416" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://playcode365.com/en/">
+<link rel="alternate" hreflang="ko" href="https://playcode365.com/">
+<link rel="alternate" hreflang="en" href="https://playcode365.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://playcode365.com/">
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/brand/favicon-16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png">
 <link rel="icon" type="image/png" sizes="48x48" href="/assets/brand/favicon-48.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/icon-180.png">
 <link rel="manifest" href="/site.webmanifest">
-<style>:root{color-scheme:dark light;--bg:#07081a;--bg-2:#0c0e24;--panel:rgba(20,22,48,.66);--panel-solid:#12142e;--field:rgba(9,10,28,.72);--line:rgba(130,150,255,.14);--line-2:rgba(130,150,255,.3);--grid:rgba(130,150,255,.07);--text:#e8ecff;--muted:#a6aecf;--faint:#8189ae;--brand:#6b7bff;--cyan:#3df5ff;--violet:#b38bff;--pink:#ff8fb8;--gold:#ffe7b0;--violet-fg:#c4a6ff;--pink-fg:#ff9cc2;--ok:#3dffa8;--warn:#ffc23d;--crit:#ff6b85;--radius:16px;--font:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","Segoe UI",system-ui,sans-serif;--mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,monospace}
-body,.card{--accent-fg:var(--accent-fg-d,#7d8bff)}
-@media (prefers-color-scheme:light){:root{--bg:#f5f7fc;--bg-2:#eaeef8;--panel:rgba(255,255,255,.74);--panel-solid:#fff;--field:#fff;--line:rgba(30,40,110,.12);--line-2:rgba(30,40,110,.26);--grid:rgba(30,40,110,.06);--text:#0d1124;--muted:#454d6e;--faint:#59618a;--violet-fg:#6a3fd9;--pink-fg:#b0245c;--ok:#08754a;--warn:#875800;--crit:#c0213f}body,.card{--accent-fg:var(--accent-fg-l,#4652e0)}}
-*,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;min-height:100vh;background:var(--bg);color:var(--text);font-family:var(--font);font-size:1rem;line-height:1.65;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip;-webkit-font-smoothing:antialiased}
-.wrap{width:100%;max-width:1160px;margin-inline:auto;padding-inline:16px}
-.sky{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(1100px 620px at 8% -12%,color-mix(in srgb,var(--accent) 15%,transparent),transparent 62%),radial-gradient(900px 520px at 100% -4%,color-mix(in srgb,var(--violet) 15%,transparent),transparent 60%),radial-gradient(700px 420px at 70% 105%,color-mix(in srgb,var(--pink) 7%,transparent),transparent 60%),var(--bg)}
-.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 72%,transparent);-webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%);border-bottom:1px solid var(--line)}
-.top-in{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;min-height:60px;padding-block:6px}
-.brand{display:inline-flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:800;font-size:1.06rem;letter-spacing:.01em;min-height:44px}
-.logo{width:32px;height:32px;flex:none;border-radius:9px}
-img{max-width:100%;height:auto}
-[hidden]{display:none!important}</style>
-<link rel="stylesheet" href="/assets/site.css?v=a8d2da1722">
-<script src="/assets/site.js?v=ca87703f96" defer></script>
+<link rel="stylesheet" href="/assets/custom/company.css">
 </head>
-<body style="--accent:#6b7bff;--accent-fg-d:#6b7bff;--accent-fg-l:#5764d1;--accent-on:#07081a">
+<body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="sky" aria-hidden="true"><i></i><i></i></div>
-<header class="top"><div class="wrap top-in">
-<a class="brand" href="/en/"><img class="logo" src="/assets/brand/icon-192.png" width="32" height="32" alt=""><span>PlayCode365</span></a>
-<nav class="nav" aria-label="Main menu"><a href="/en/#games">Games</a><a href="/en/news/">News</a><a href="/en/about/">About</a><a href="/en/contact/">Contact</a></nav><div class="langs"><a class="lang" href="/" hreflang="ko" lang="ko">한국어</a></div>
+<header class="head"><div class="wrap head-in">
+  <a class="mark" href="/en/"><img src="/assets/brand/icon-192.png" width="28" height="28" alt="">PlayCode365</a>
+  <nav class="menu" aria-label="Main menu">
+    <a href="#games">Work</a>
+    <a href="/en/about/">About</a>
+    <a href="/en/news/">News</a>
+    <a href="/en/contact/">Contact</a>
+    <a class="lang" href="/" hreflang="ko" lang="ko">한국어</a>
+  </nav>
 </div></header>
-<div class="lang-hint" data-lang="ko" lang="ko" hidden><div class="wrap"><span>한국어 페이지가 있어요.</span> <a href="/" hreflang="ko">한국어로 보기</a><button type="button" class="lang-hint-close" aria-label="닫기">×</button></div></div>
-<main id="main" tabindex="-1">
-<section class="hero wrap hero-grid"><div class="hero-text">
-<p class="eyebrow">Indie Game Studio</p>
-<h1 class="hero-title"><span class="grad">Small Studio, Infinite Worlds.</span></h1>
-<p class="lead">We create worlds beyond imagination,
 
-bringing endless adventures to life.</p>
-<p class="cta"><a class="btn btn-primary" href="#games">See our games</a><a class="btn btn-ghost" href="/en/about/">About the studio</a></p>
-</div><div class="hero-logo"><img src="/assets/brand/playcode-logo.png" width="1254" height="1254" alt="PlayCode365 logo" fetchpriority="high" decoding="async"></div>
-</section>
-<div class="wrap sec" id="games"><section class="games-sec" aria-labelledby="h-grid-live"><h2 id="h-grid-live" class="sec-title">Play now</h2><ul class="grid grid-live"><li class="card panel" style="--accent:#7c5cff;--accent-fg-d:#8163ff;--accent-fg-l:#7355ed;--accent-on:#07081a">
-<div class="card-art card-shots"><img src="/media/imposters/en-1.png" alt="" loading="lazy" decoding="async" width="1320" height="2868"><img src="/media/imposters/en-2.png" alt="" loading="lazy" decoding="async" width="1320" height="2868"><img src="/media/imposters/en-3.png" alt="" loading="lazy" decoding="async" width="1320" height="2868"></div>
-<div class="card-body"><span class="chip chip-released">Out now</span>
-<h3><a class="card-link" href="/en/imposters/">Ad-Free Imposters</a></h3>
-<p class="card-sub">Play ad-free with one phone</p>
-<p class="card-cta" aria-hidden="true">Learn more →</p>
-<p class="card-meta">iPhone · iPad</p>
-</div></li><li class="card panel" style="--accent:#7c5cff;--accent-fg-d:#8163ff;--accent-fg-l:#7355ed;--accent-on:#07081a">
-<div class="card-art card-shots"><img src="/media/siren-defense/en-1.png" alt="" loading="lazy" decoding="async" width="1320" height="2868"><img src="/media/siren-defense/en-2.png" alt="" loading="lazy" decoding="async" width="1320" height="2868"><img src="/media/siren-defense/en-3.png" alt="" loading="lazy" decoding="async" width="1320" height="2868"></div>
-<div class="card-body"><span class="chip chip-released">Out now</span>
-<h3><a class="card-link" href="/en/siren-defense/">Siren Defense</a></h3>
-<p class="card-sub">Drag, Shoot, Hold the Line</p>
-<p class="card-cta" aria-hidden="true">Learn more →</p>
-<p class="card-meta">iPhone · iPad</p>
-</div></li></ul></section><section class="games-sec" aria-labelledby="h-grid-dev"><h2 id="h-grid-dev" class="sec-title">In development</h2><ul class="grid grid-dev"><li class="card panel" style="--accent:#7c5cff;--accent-fg-d:#8163ff;--accent-fg-l:#7355ed;--accent-on:#07081a">
-<div class="card-art art-gen" aria-hidden="true"><span>A</span></div>
-<div class="card-body"><span class="chip chip-development">In development</span>
-<h3><a class="card-link" href="/en/after-plan-b/">After Plan B</a></h3>
+<main id="main">
+  <section class="wrap hero">
+    <div>
+      <p class="label">PlayCode365</p>
+      <h1>We make<br>games and apps.</h1>
+      <p class="intro">We made Siren Defense, Ad-Free Imposters and the budget app Mupple. We plan, build, ship and keep updating them ourselves.</p>
+    </div>
+    <ul class="icons">
+      <li><a href="/en/siren-defense/"><img src="/media/siren-defense/icon.png" width="256" height="256" alt=""><span>Siren Defense</span></a></li>
+      <li><a href="/en/imposters/"><img src="/media/imposters/icon.png" width="256" height="256" alt=""><span>Ad-Free Imposters</span></a></li>
+      <li><a href="https://playcode365.com/mupple/"><img src="/assets/custom/mupple-icon.png" width="256" height="256" alt=""><span>Mupple</span></a></li>
+    </ul>
+  </section>
 
-<p class="card-cta" aria-hidden="true">Learn more →</p>
-<p class="card-meta">iPhone · iPad</p>
-</div></li></ul></section></div>
+  <section class="wrap sec" aria-labelledby="h-what">
+    <h2 id="h-what" class="sec-h"><span>01</span>What we do</h2>
+    <div>
+      <div class="what">
+        <div>
+          <h3>Games</h3>
+          <p>Simple rules, satisfying feel. Mobile games you can pick up even in a short break.</p>
+        </div>
+        <div>
+          <h3>Apps</h3>
+          <p>Apps that take a chore off your hands. Our first is Mupple, a budget app couples and families keep together.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="wrap sec" aria-labelledby="h-about"><div class="about-strip panel"><h2 id="h-about">Small, and finished with care</h2><p>We create worlds beyond imagination,
+  <section class="wrap sec" id="games" aria-labelledby="h-works">
+    <h2 id="h-works" class="sec-h"><span>02</span>Work</h2>
+    <div>
+      <div class="works-group">
+        <h3>Games</h3>
+        <ul class="works">
+<li class="pcs-game pcs-game-has-icon" data-status="released"><a href="/en/imposters/">
+<span class="pcs-game-art" aria-hidden="true"><img src="/media/imposters/icon.png" alt="" loading="lazy" decoding="async" width="256" height="256"></span>
+<span class="pcs-game-text"><span class="pcs-game-status">Out now</span><strong class="pcs-game-name">Ad-Free Imposters</strong><span class="pcs-game-sub">Play ad-free with one phone</span><span class="pcs-game-meta">iPhone · iPad</span></span>
+</a></li>
+<li class="pcs-game pcs-game-has-icon" data-status="released"><a href="/en/siren-defense/">
+<span class="pcs-game-art" aria-hidden="true"><img src="/media/siren-defense/icon.png" alt="" loading="lazy" decoding="async" width="256" height="256"></span>
+<span class="pcs-game-text"><span class="pcs-game-status">Out now</span><strong class="pcs-game-name">Siren Defense</strong><span class="pcs-game-sub">Drag, Shoot, Hold the Line</span><span class="pcs-game-meta">iPhone · iPad</span></span>
+</a></li>
+<li class="pcs-game" data-status="development"><a href="/en/after-plan-b/">
+<span class="pcs-game-art" aria-hidden="true"><span class="pcs-game-initial">A</span></span>
+<span class="pcs-game-text"><span class="pcs-game-status">In development</span><strong class="pcs-game-name">After Plan B</strong><span class="pcs-game-meta">iPhone · iPad</span></span>
+</a></li>
+        </ul>
+      </div>
+      <div class="works-group">
+        <h3>Apps</h3>
+        <ul class="works">
+          <li class="pcs-game" data-status="released"><a href="https://playcode365.com/mupple/">
+            <span class="pcs-game-art" aria-hidden="true"><img src="/assets/custom/mupple-icon.png" width="256" height="256" alt="" loading="lazy" decoding="async"></span>
+            <span class="pcs-game-text"><span class="pcs-game-status">Out now</span><strong class="pcs-game-name">Mupple</strong><span class="pcs-game-sub">A shared budget and net-worth app for couples</span><span class="pcs-game-meta">iPhone · iPad · Mac</span></span>
+          </a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-bringing endless adventures to life.</p><a class="more" href="/en/about/">Our story →</a></div></section>
+  <section class="wrap sec" aria-labelledby="h-values">
+    <h2 id="h-values" class="sec-h"><span>03</span>What we hold to</h2>
+    <ol class="values">
+      <li><div><strong>Small and sturdy</strong><p>We build so that what we ship can be looked after for a long time.</p></div></li>
+      <li><div><strong>Only what we need</strong><p>For every product, we publish what we collect and why.</p></div></li>
+      <li><div><strong>Answering with updates</strong><p>We listen to the people who use our work, and answer with updates.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="wrap sec contact" aria-labelledby="h-contact">
+    <h2 id="h-contact" class="sec-h"><span>04</span>Contact</h2>
+    <div>
+      <p>Questions or ideas about our games and apps are always welcome.</p>
+      <a class="btn" href="/en/contact/">Contact us</a>
+    </div>
+  </section>
 </main>
+
 <footer class="foot"><div class="wrap foot-grid">
-<div class="foot-brand"><a class="brand" href="/en/"><img class="logo" src="/assets/brand/icon-192.png" width="32" height="32" alt=""><span>PlayCode365</span></a><p>Small Studio, Infinite Worlds.</p></div>
+<div class="foot-brand"><a class="brand" href="/en/"><img class="logo" src="/assets/brand/icon-192.png" width="32" height="32" alt=""><span>PlayCode365</span></a><p>We make games and apps.</p></div>
 <nav aria-labelledby="fg-h"><h2 id="fg-h">Games</h2><ul><li><a href="/en/after-plan-b/">After Plan B</a></li><li><a href="/en/imposters/">Ad-Free Imposters</a></li><li><a href="/en/siren-defense/">Siren Defense</a></li></ul></nav><nav aria-labelledby="fs-h"><h2 id="fs-h">Studio</h2><ul><li><a href="/en/about/">About</a></li><li><a href="/en/news/">News</a></li><li><a href="/en/contact/">Contact</a></li></ul></nav><section class="biz" aria-labelledby="biz-h"><h2 id="biz-h">Business information</h2><dl><div><dt>Company</dt><dd>playcode365</dd></div><div><dt>CEO</dt><dd>김민성</dd></div><div><dt>Business registration no.</dt><dd>169-09-03459 <a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=1690903459" rel="noopener">Verify</a></dd></div><div><dt>Address</dt><dd>Hannae-ro 62/12-2002</dd></div><div><dt>Support</dt><dd><a href="mailto:playcode365@gmail.com">playcode365@gmail.com</a></dd></div><div><dt>Phone</dt><dd><a href="tel:01045519035">010-4551-9035</a></dd></div><div><dt>Privacy officer</dt><dd>김민성 (playcode365@gmail.com)</dd></div></dl></section>
 </div><div class="wrap foot-bottom"><small>© 2026 playcode365</small></div></footer>
 </body>

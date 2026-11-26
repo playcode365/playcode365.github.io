@@ -3,78 +3,125 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; img-src &#39;self&#39; data:; style-src &#39;self&#39; &#39;unsafe-inline&#39;; script-src &#39;self&#39;; connect-src &#39;self&#39;; form-action &#39;self&#39;; base-uri &#39;self&#39;; object-src &#39;none&#39;">
-<title>PlayCode365 — 작은 스튜디오, 무한한 세계</title>
-<meta name="description" content="상상의 한계를 넘어 새로운 세계를 만들고, 끝없는 모험을 현실로 만듭니다.">
-<link rel="canonical" href="https://playcode365.com/"><link rel="alternate" hreflang="ko" href="https://playcode365.com/"><link rel="alternate" hreflang="en" href="https://playcode365.com/en/"><link rel="alternate" hreflang="x-default" href="https://playcode365.com/">
-<meta property="og:type" content="website"><meta property="og:site_name" content="PlayCode365"><meta property="og:title" content="PlayCode365 — 작은 스튜디오, 무한한 세계"><meta property="og:description" content="상상의 한계를 넘어 새로운 세계를 만들고, 끝없는 모험을 현실로 만듭니다."><meta property="og:locale" content="ko_KR"><meta property="og:url" content="https://playcode365.com/"><meta property="og:image" content="https://playcode365.com/assets/brand/playcode-logo.png"><meta name="twitter:image" content="https://playcode365.com/assets/brand/playcode-logo.png"><meta property="og:image:width" content="1254"><meta property="og:image:height" content="1254"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="PlayCode365 — 작은 스튜디오, 무한한 세계">
-<meta name="theme-color" content="#07081a" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f5f7fc" media="(prefers-color-scheme: light)">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
+<title>PlayCode365 — 게임과 앱을 만듭니다</title>
+<meta name="description" content="PlayCode365는 모바일 게임과 앱을 만드는 작은 스튜디오입니다. 사이렌 디펜스, 광고없는 라이어게임, 머플을 만들었습니다.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PlayCode365">
+<meta property="og:title" content="PlayCode365 — 게임과 앱을 만듭니다">
+<meta property="og:description" content="사이렌 디펜스와 광고없는 라이어게임, 가계부 앱 머플을 만들었습니다. 기획부터 출시, 이후 업데이트까지 직접 합니다.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://playcode365.com/">
+<meta property="og:image" content="https://playcode365.com/assets/brand/playcode-logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141416" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://playcode365.com/">
+<link rel="alternate" hreflang="ko" href="https://playcode365.com/">
+<link rel="alternate" hreflang="en" href="https://playcode365.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://playcode365.com/">
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/brand/favicon-16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png">
 <link rel="icon" type="image/png" sizes="48x48" href="/assets/brand/favicon-48.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/icon-180.png">
 <link rel="manifest" href="/site.webmanifest">
-<style>:root{color-scheme:dark light;--bg:#07081a;--bg-2:#0c0e24;--panel:rgba(20,22,48,.66);--panel-solid:#12142e;--field:rgba(9,10,28,.72);--line:rgba(130,150,255,.14);--line-2:rgba(130,150,255,.3);--grid:rgba(130,150,255,.07);--text:#e8ecff;--muted:#a6aecf;--faint:#8189ae;--brand:#6b7bff;--cyan:#3df5ff;--violet:#b38bff;--pink:#ff8fb8;--gold:#ffe7b0;--violet-fg:#c4a6ff;--pink-fg:#ff9cc2;--ok:#3dffa8;--warn:#ffc23d;--crit:#ff6b85;--radius:16px;--font:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","Segoe UI",system-ui,sans-serif;--mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,monospace}
-body,.card{--accent-fg:var(--accent-fg-d,#7d8bff)}
-@media (prefers-color-scheme:light){:root{--bg:#f5f7fc;--bg-2:#eaeef8;--panel:rgba(255,255,255,.74);--panel-solid:#fff;--field:#fff;--line:rgba(30,40,110,.12);--line-2:rgba(30,40,110,.26);--grid:rgba(30,40,110,.06);--text:#0d1124;--muted:#454d6e;--faint:#59618a;--violet-fg:#6a3fd9;--pink-fg:#b0245c;--ok:#08754a;--warn:#875800;--crit:#c0213f}body,.card{--accent-fg:var(--accent-fg-l,#4652e0)}}
-*,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;min-height:100vh;background:var(--bg);color:var(--text);font-family:var(--font);font-size:1rem;line-height:1.65;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip;-webkit-font-smoothing:antialiased}
-.wrap{width:100%;max-width:1160px;margin-inline:auto;padding-inline:16px}
-.sky{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(1100px 620px at 8% -12%,color-mix(in srgb,var(--accent) 15%,transparent),transparent 62%),radial-gradient(900px 520px at 100% -4%,color-mix(in srgb,var(--violet) 15%,transparent),transparent 60%),radial-gradient(700px 420px at 70% 105%,color-mix(in srgb,var(--pink) 7%,transparent),transparent 60%),var(--bg)}
-.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 72%,transparent);-webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%);border-bottom:1px solid var(--line)}
-.top-in{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;min-height:60px;padding-block:6px}
-.brand{display:inline-flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:800;font-size:1.06rem;letter-spacing:.01em;min-height:44px}
-.logo{width:32px;height:32px;flex:none;border-radius:9px}
-img{max-width:100%;height:auto}
-[hidden]{display:none!important}</style>
-<link rel="stylesheet" href="/assets/site.css?v=a8d2da1722">
-<script src="/assets/site.js?v=ca87703f96" defer></script>
+<link rel="stylesheet" href="/assets/custom/company.css">
 </head>
-<body style="--accent:#6b7bff;--accent-fg-d:#6b7bff;--accent-fg-l:#5764d1;--accent-on:#07081a">
+<body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
-<div class="sky" aria-hidden="true"><i></i><i></i></div>
-<header class="top"><div class="wrap top-in">
-<a class="brand" href="/"><img class="logo" src="/assets/brand/icon-192.png" width="32" height="32" alt=""><span>PlayCode365</span></a>
-<nav class="nav" aria-label="주 메뉴"><a href="/#games">게임</a><a href="/news/">소식</a><a href="/about/">소개</a><a href="/contact/">문의</a></nav><div class="langs"><a class="lang" href="/en/" hreflang="en" lang="en">English</a></div>
+<header class="head"><div class="wrap head-in">
+  <a class="mark" href="/"><img src="/assets/brand/icon-192.png" width="28" height="28" alt="">PlayCode365</a>
+  <nav class="menu" aria-label="주 메뉴">
+    <a href="#games">만든 것</a>
+    <a href="/about/">소개</a>
+    <a href="/news/">소식</a>
+    <a href="/contact/">문의</a>
+    <a class="lang" href="/en/" hreflang="en" lang="en">English</a>
+  </nav>
 </div></header>
-<div class="lang-hint" data-lang="en" lang="en" hidden><div class="wrap"><span>This page is available in English.</span> <a href="/en/" hreflang="en">View in English</a><button type="button" class="lang-hint-close" aria-label="Close">×</button></div></div>
-<main id="main" tabindex="-1">
-<section class="hero wrap hero-grid"><div class="hero-text">
-<p class="eyebrow">Indie Game Studio</p>
-<h1 class="hero-title"><span class="grad">작은 스튜디오, 무한한 세계</span></h1>
-<p class="lead">상상의 한계를 넘어 새로운 세계를 만들고, 끝없는 모험을 현실로 만듭니다.</p>
-<p class="cta"><a class="btn btn-primary" href="#games">게임 보기</a><a class="btn btn-ghost" href="/about/">스튜디오 소개</a></p>
-</div><div class="hero-logo"><img src="/assets/brand/playcode-logo.png" width="1254" height="1254" alt="PlayCode365 로고" fetchpriority="high" decoding="async"></div>
-</section>
-<div class="wrap sec" id="games"><section class="games-sec" aria-labelledby="h-grid-live"><h2 id="h-grid-live" class="sec-title">플레이할 수 있는 게임</h2><ul class="grid grid-live"><li class="card panel" style="--accent:#7c5cff;--accent-fg-d:#8163ff;--accent-fg-l:#7355ed;--accent-on:#07081a">
-<div class="card-art card-shots"><img src="/media/imposters/ko-1.png" alt="" loading="lazy" decoding="async" width="1320" height="2868"><img src="/media/imposters/ko-2.png" alt="" loading="lazy" decoding="async" width="1320" height="2868"><img src="/media/imposters/ko-3.png" alt="" loading="lazy" decoding="async" width="1320" height="2868"></div>
-<div class="card-body"><span class="chip chip-released">출시</span>
-<h3><a class="card-link" href="/imposters/">광고없는 라이어게임</a></h3>
-<p class="card-sub">핸드폰 한 개로 광고없이 즐기세요!</p>
-<p class="card-cta" aria-hidden="true">자세히 보기 →</p>
-<p class="card-meta">iPhone · iPad</p>
-</div></li><li class="card panel" style="--accent:#7c5cff;--accent-fg-d:#8163ff;--accent-fg-l:#7355ed;--accent-on:#07081a">
-<div class="card-art card-shots"><img src="/media/siren-defense/ko-1.jpg" alt="" loading="lazy" decoding="async" width="603" height="1311"><img src="/media/siren-defense/ko-2.jpg" alt="" loading="lazy" decoding="async" width="603" height="1311"><img src="/media/siren-defense/ko-3.jpg" alt="" loading="lazy" decoding="async" width="603" height="1311"></div>
-<div class="card-body"><span class="chip chip-released">출시</span>
-<h3><a class="card-link" href="/siren-defense/">사이렌 디펜스</a></h3>
-<p class="card-sub">손끝으로 막아내는 4레인 디펜스</p>
-<p class="card-cta" aria-hidden="true">자세히 보기 →</p>
-<p class="card-meta">iPhone · iPad</p>
-</div></li></ul></section><section class="games-sec" aria-labelledby="h-grid-dev"><h2 id="h-grid-dev" class="sec-title">만들고 있는 게임</h2><ul class="grid grid-dev"><li class="card panel" style="--accent:#7c5cff;--accent-fg-d:#8163ff;--accent-fg-l:#7355ed;--accent-on:#07081a">
-<div class="card-art art-gen" aria-hidden="true"><span>A</span></div>
-<div class="card-body"><span class="chip chip-development">개발 중</span>
-<h3><a class="card-link" href="/after-plan-b/">After Plan B</a></h3>
 
-<p class="card-cta" aria-hidden="true">자세히 보기 →</p>
-<p class="card-meta">iPhone · iPad</p>
-</div></li></ul></section></div>
+<main id="main">
+  <section class="wrap hero">
+    <div>
+      <p class="label">PlayCode365</p>
+      <h1>게임과 앱을<br>만듭니다.</h1>
+      <p class="intro">사이렌 디펜스와 광고없는 라이어게임, 가계부 앱 머플을 만들었습니다. 기획부터 출시, 이후 업데이트까지 직접 합니다.</p>
+    </div>
+    <ul class="icons">
+      <li><a href="/siren-defense/"><img src="/media/siren-defense/icon.png" width="256" height="256" alt=""><span>사이렌 디펜스</span></a></li>
+      <li><a href="/imposters/"><img src="/media/imposters/icon.png" width="256" height="256" alt=""><span>광고없는 라이어게임</span></a></li>
+      <li><a href="https://playcode365.com/mupple/"><img src="/assets/custom/mupple-icon.png" width="256" height="256" alt=""><span>머플</span></a></li>
+    </ul>
+  </section>
 
-<section class="wrap sec" aria-labelledby="h-about"><div class="about-strip panel"><h2 id="h-about">작게, 그리고 끝까지</h2><p>상상의 한계를 넘어 새로운 세계를 만들고, 끝없는 모험을 현실로 만듭니다.</p><a class="more" href="/about/">스튜디오 이야기 →</a></div></section>
+  <section class="wrap sec" aria-labelledby="h-what">
+    <h2 id="h-what" class="sec-h"><span>01</span>하는 일</h2>
+    <div>
+      <div class="what">
+        <div>
+          <h3>게임</h3>
+          <p>규칙은 단순하게, 손맛은 깊게. 짧은 시간에도 꺼내 들 수 있는 모바일 게임을 만듭니다.</p>
+        </div>
+        <div>
+          <h3>앱</h3>
+          <p>생활에 필요한 일을 덜어 주는 앱을 만듭니다. 첫 앱은 부부와 가족이 함께 쓰는 가계부 머플입니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="games" aria-labelledby="h-works">
+    <h2 id="h-works" class="sec-h"><span>02</span>만든 것</h2>
+    <div>
+      <div class="works-group">
+        <h3>게임</h3>
+        <ul class="works">
+<li class="pcs-game pcs-game-has-icon" data-status="released"><a href="/imposters/">
+<span class="pcs-game-art" aria-hidden="true"><img src="/media/imposters/icon.png" alt="" loading="lazy" decoding="async" width="256" height="256"></span>
+<span class="pcs-game-text"><span class="pcs-game-status">출시</span><strong class="pcs-game-name">광고없는 라이어게임</strong><span class="pcs-game-sub">핸드폰 한 개로 광고없이 즐기세요!</span><span class="pcs-game-meta">iPhone · iPad</span></span>
+</a></li>
+<li class="pcs-game pcs-game-has-icon" data-status="released"><a href="/siren-defense/">
+<span class="pcs-game-art" aria-hidden="true"><img src="/media/siren-defense/icon.png" alt="" loading="lazy" decoding="async" width="256" height="256"></span>
+<span class="pcs-game-text"><span class="pcs-game-status">출시</span><strong class="pcs-game-name">사이렌 디펜스</strong><span class="pcs-game-sub">손끝으로 막아내는 4레인 디펜스</span><span class="pcs-game-meta">iPhone · iPad</span></span>
+</a></li>
+<li class="pcs-game" data-status="development"><a href="/after-plan-b/">
+<span class="pcs-game-art" aria-hidden="true"><span class="pcs-game-initial">A</span></span>
+<span class="pcs-game-text"><span class="pcs-game-status">개발 중</span><strong class="pcs-game-name">After Plan B</strong><span class="pcs-game-meta">iPhone · iPad</span></span>
+</a></li>
+        </ul>
+      </div>
+      <div class="works-group">
+        <h3>앱</h3>
+        <ul class="works">
+          <li class="pcs-game" data-status="released"><a href="https://playcode365.com/mupple/">
+            <span class="pcs-game-art" aria-hidden="true"><img src="/assets/custom/mupple-icon.png" width="256" height="256" alt="" loading="lazy" decoding="async"></span>
+            <span class="pcs-game-text"><span class="pcs-game-status">출시</span><strong class="pcs-game-name">머플</strong><span class="pcs-game-sub">맞벌이·신혼부부를 위한 공동 가계부·자산관리 앱</span><span class="pcs-game-meta">iPhone · iPad · Mac</span></span>
+          </a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="h-values">
+    <h2 id="h-values" class="sec-h"><span>03</span>우리가 지키는 것</h2>
+    <ol class="values">
+      <li><div><strong>작고 튼튼하게</strong><p>출시한 서비스를 오래 운영할 수 있도록 만듭니다.</p></div></li>
+      <li><div><strong>꼭 필요한 정보만</strong><p>무엇을 왜 수집하는지 서비스마다 공개합니다.</p></div></li>
+      <li><div><strong>의견에는 업데이트로</strong><p>이용자의 목소리에 귀 기울이고, 업데이트로 답합니다.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="wrap sec contact" aria-labelledby="h-contact">
+    <h2 id="h-contact" class="sec-h"><span>04</span>문의</h2>
+    <div>
+      <p>게임이나 앱 이용 중 궁금한 점, 제안이 있으면 보내 주세요.</p>
+      <a class="btn" href="/contact/">문의하기</a>
+    </div>
+  </section>
 </main>
+
 <footer class="foot"><div class="wrap foot-grid">
-<div class="foot-brand"><a class="brand" href="/"><img class="logo" src="/assets/brand/icon-192.png" width="32" height="32" alt=""><span>PlayCode365</span></a><p>작은 스튜디오, 무한한 세계</p></div>
+<div class="foot-brand"><a class="brand" href="/"><img class="logo" src="/assets/brand/icon-192.png" width="32" height="32" alt=""><span>PlayCode365</span></a><p>게임과 앱을 만듭니다.</p></div>
 <nav aria-labelledby="fg-h"><h2 id="fg-h">게임</h2><ul><li><a href="/after-plan-b/">After Plan B</a></li><li><a href="/imposters/">광고없는 라이어게임</a></li><li><a href="/siren-defense/">사이렌 디펜스</a></li></ul></nav><nav aria-labelledby="fs-h"><h2 id="fs-h">스튜디오</h2><ul><li><a href="/about/">소개</a></li><li><a href="/news/">소식</a></li><li><a href="/contact/">문의</a></li></ul></nav><section class="biz" aria-labelledby="biz-h"><h2 id="biz-h">사업자 정보</h2><dl><div><dt>상호</dt><dd>playcode365</dd></div><div><dt>대표</dt><dd>김민성</dd></div><div><dt>사업자등록번호</dt><dd>169-09-03459 <a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=1690903459" rel="noopener">사업자정보 확인</a></dd></div><div><dt>주소</dt><dd>서울특별시 금천구 한내로 62</dd></div><div><dt>고객센터</dt><dd><a href="mailto:playcode365@gmail.com">playcode365@gmail.com</a></dd></div><div><dt>전화</dt><dd><a href="tel:01045519035">010-4551-9035</a></dd></div><div><dt>개인정보 보호책임자</dt><dd>김민성 (playcode365@gmail.com)</dd></div></dl></section>
 </div><div class="wrap foot-bottom"><small>© 2026 playcode365</small></div></footer>
 </body>
