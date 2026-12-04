@@ -163,7 +163,7 @@ unity.com, 165977923, DIRECT, 96cabb5fbdde37a7
 connekt.ai, 5585919044, RESELLER
 indexexchange.com, 214183, RESELLER, 50b1c356f2c5c8fc
 lunamedia.io, 2fdb16a1-5025-4c41-9b17-e01e47ebc8b4, RESELLER, 524ecb396915caaf
-ironsrc.com, [yourironSourcePublisherAccountID], Direct
+ironsrc.com, 705481, DIRECT
 media.net, 8CUH2L333, RESELLER
 sharethrough.com, 3817, RESELLER, d53b998a7bd4ecd2
 playdigo.com, 1956, RESELLER
