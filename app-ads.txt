@@ -1,4 +1,5 @@
 OWNERDOMAIN=playcode365.com
+google.com, pub-1330705326844929, DIRECT, f08c47fec0942fa0
 toponad.com, 165535463cfb70, RESELLER, 1d49fe424a1a456d
 pubmatic.com, 160145, RESELLER, 5d62403b186f2ace
 pubmatic.com, 159906, RESELLER, 5d62403b186f2ace
