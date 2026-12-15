@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["F7Z9SYW6N5.com.playcode365.moneymoon"],
+        "components": [
+          { "/": "/mupple/join/*", "comment": "Mupple invite links" }
+        ]
+      }
+    ]
+  }
+}

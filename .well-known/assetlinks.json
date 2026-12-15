@@ -1,0 +1,15 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.playcode365.moaon",
+      "sha256_cert_fingerprints": [
+        "91:46:28:7F:C7:42:DA:E0:3F:9C:6B:47:0F:5F:33:DD:12:88:9C:60:0F:3F:E4:F9:08:A0:E9:BF:61:0C:95:EB",
+        "40:94:48:AE:3C:1D:06:9A:BE:CD:F4:79:1C:B2:B4:21:74:E0:A7:A3:18:7E:E1:52:CA:8D:2E:18:07:EC:F9:8F",
+        "AB:83:4C:2D:57:A0:69:33:AF:7A:52:5C:B5:EC:57:30:8F:5C:C8:FE:A2:F6:FD:04:86:87:DD:3B:E5:43:33:6C",
+        "DC:6F:C7:39:DF:89:51:81:EC:DE:13:7B:29:30:00:58:EB:76:4C:C1:8D:F9:77:74:5A:72:ED:DF:D0:81:6C:F5"
+      ]
+    }
+  }
+]
