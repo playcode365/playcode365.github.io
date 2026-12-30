@@ -3,19 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
-<title>PlayCode365 — 게임과 앱을 만듭니다</title>
-<meta name="description" content="PlayCode365는 모바일 게임과 앱을 만드는 작은 스튜디오입니다. 핫샷 라이더, 광고없는 라이어게임, 머플을 만들었습니다.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
+<title>PlayCode365 | 핫샷 라이더, 라이어게임, 머플을 만든 게임·앱 스튜디오</title>
+<meta name="description" content="모바일 게임과 앱을 만드는 PlayCode365 공식 홈페이지. 배달 전투 레이싱 핫샷 라이더, 광고없는 라이어게임, 부부 공동 가계부 머플의 소식과 다운로드 링크를 볼 수 있어요.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PlayCode365">
-<meta property="og:title" content="PlayCode365 — 게임과 앱을 만듭니다">
-<meta property="og:description" content="핫샷 라이더, 광고없는 라이어게임과 가계부 앱 머플을 만들었습니다. 기획부터 출시, 이후 업데이트까지 직접 합니다.">
+<meta property="og:title" content="PlayCode365 | 핫샷 라이더, 라이어게임, 머플을 만든 게임·앱 스튜디오">
+<meta property="og:description" content="모바일 게임과 앱을 만드는 PlayCode365 공식 홈페이지. 배달 전투 레이싱 핫샷 라이더, 광고없는 라이어게임, 부부 공동 가계부 머플의 소식과 다운로드 링크를 볼 수 있어요.">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://playcode365.com/">
-<meta property="og:image" content="https://playcode365.com/assets/brand/playcode-logo.png">
-<meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141416" media="(prefers-color-scheme: dark)">
+<meta property="og:image" content="https://playcode365.com/assets/custom/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PlayCode365 | 핫샷 라이더, 라이어게임, 머플을 만든 게임·앱 스튜디오">
+<meta name="twitter:description" content="모바일 게임과 앱을 만드는 PlayCode365 공식 홈페이지. 배달 전투 레이싱 핫샷 라이더, 광고없는 라이어게임, 부부 공동 가계부 머플의 소식과 다운로드 링크를 볼 수 있어요.">
+<meta name="twitter:image" content="https://playcode365.com/assets/custom/og.jpg">
+<meta name="theme-color" content="#2fd9cf">
 <link rel="canonical" href="https://playcode365.com/">
 <link rel="alternate" hreflang="ko" href="https://playcode365.com/">
 <link rel="alternate" hreflang="en" href="https://playcode365.com/en/">
@@ -25,100 +29,97 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/assets/brand/favicon-48.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/icon-180.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/custom/company.css">
+<link rel="preload" href="/assets/custom/bunny.webp" as="image">
+<link rel="preload" href="/assets/fonts/bagel-fat-one-base.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Bagel Fat One";src:url(/assets/fonts/bagel-fat-one-more.woff2) format("woff2");font-display:swap;unicode-range:U+AC00-D7A3}
+@font-face{font-family:"Bagel Fat One";src:url(/assets/fonts/bagel-fat-one-base.woff2) format("woff2");font-display:swap;unicode-range:U+20-7E,U+A9,U+B7,U+2013-2014,U+2018-2019,U+201C-201D,U+2026,U+AC00,U+AC1C-AC1D,U+AC83,U+AC8C,U+ACC4,U+ACE0,U+ACFC,U+AD00,U+AD11,U+ADF8,U+AE30,U+AE4C,U+B05D,U+B09C,U+B0B4,U+B294,U+B2C8,U+B2E4,U+B2EC,U+B354,U+B370,U+B3C4,U+B4DC,U+B4E0,U+B4E4,U+B4ED,U+B527,U+B77C-B77D,U+B808,U+B85C,U+B8CC,U+B97C,U+B9AC,U+B9B0,U+B9CC,U+B9D0,U+B9F5,U+BA38,U+BAA8,U+BB34,U+BB38,U+BB3B,U+BBF8,U+BC14,U+BC29,U+BC30,U+BCA4,U+BCF4,U+BCF8,U+C0AC-C0AD,U+C0C8,U+C0F7,U+C138,U+C18C,U+C218,U+C2A4,U+C2DC-C2DD,U+C2F1,U+C548,U+C571,U+C57D,U+C5B4,U+C5C5-C5C6,U+C5F0,U+C694,U+C6A9,U+C6B0,U+C6B4,U+C6C0,U+C6D0,U+C744,U+C74C,U+C758,U+C774,U+C778,U+C77C,U+C784,U+C788,U+C790-C791,U+C804,U+C815,U+C81C,U+C8FC,U+C9C0,U+C9C8,U+C9D5,U+CC3E,U+CC45,U+CC98,U+CD9C,U+CE58,U+CE68,U+D06C,U+D0B7,U+D130,U+D22C,U+D2B8-D2B9,U+D398,U+D488,U+D504,U+D50C,U+D558,U+D560,U+D56B,U+D68C}
+:root{color-scheme:light;--ink:#2b0f16;--sea:#2fd9cf;--rain:#ffc52e;--ketchup:#e4232c;--bg:#fff;--bg-2:#eafaf8;--text:var(--ink);--muted:#644a50;--faint:#7a6167;--line:#e6dbda;--line-2:#2b0f16;--field:#fff;--ok:#08754a;--warn:#8a5a00;--crit:#c0213f;--font:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","Segoe UI",system-ui,sans-serif;--display:"Bagel Fat One",var(--font);--mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,monospace}
+body,.card{--accent-fg:var(--accent-fg-l,#c81c25)}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--text);font-family:var(--font);font-size:1.0625rem;line-height:1.65;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+@media (max-width:820px){.wrap{width:calc(100% - 40px)}}
+.band .top,.band .page-head{background:var(--accent);color:var(--accent-on)}
+.top-in{display:flex;flex-wrap:wrap;align-items:center;gap:0 32px;padding-block:14px;font-weight:700}
+.top a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.brand{gap:10px;font-size:1.15rem;margin-right:auto}
+.logo{width:34px;height:34px;flex:none;border-radius:9px}
+.nav{display:flex;gap:0 32px}
+@media (max-width:820px){.top-in{gap:0 20px;padding-block:8px}.brand{flex-basis:100%}.nav{gap:0 20px}}
+img{max-width:100%;height:auto}
+[hidden]{display:none!important}</style>
+<link rel="stylesheet" href="/assets/site.css?v=f35b7c0fec">
+<link rel="stylesheet" href="/assets/custom/home.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://playcode365.com/#organization","name":"PlayCode365","url":"https://playcode365.com/","logo":"https://playcode365.com/assets/brand/icon-512.png","email":"dev@playcode365.com"},{"@type":"WebSite","@id":"https://playcode365.com/#website","name":"PlayCode365","url":"https://playcode365.com/","inLanguage":"ko","publisher":{"@id":"https://playcode365.com/#organization"}},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"핫샷 라이더","url":"https://playcode365.com/delivery-survival/"},{"@type":"ListItem","position":2,"name":"광고없는 라이어게임","url":"https://playcode365.com/imposters/"},{"@type":"ListItem","position":3,"name":"머플","url":"https://playcode365.com/mupple/"}]}]}</script>
+<script src="/assets/custom/home.js" defer></script>
+<noscript><link rel="stylesheet" href="/assets/custom/nojs.css"></noscript>
 </head>
 <body>
-<a class="skip" href="#main">본문으로 건너뛰기</a>
-<header class="head"><div class="wrap head-in">
-  <a class="mark" href="/"><img src="/assets/brand/icon-192.png" width="28" height="28" alt="">PlayCode365</a>
-  <nav class="menu" aria-label="주 메뉴">
-    <a href="#games">만든 것</a>
-    <a href="/about/">소개</a>
-    <a href="/news/">소식</a>
-    <a href="/contact/">문의</a>
-    <a class="lang" href="/en/" hreflang="en" lang="en">English</a>
-  </nav>
+<a class="skip" href="#games">본문으로 건너뛰기</a>
+<div class="stage">
+  <video muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+  <canvas aria-hidden="true"></canvas>
+<header class="top"><div class="wrap top-in">
+<a class="brand" href="/"><img class="logo" src="/assets/brand/icon-192.png" width="32" height="32" alt=""><span>PlayCode365</span></a>
+<nav class="nav" aria-label="주 메뉴"><a href="/#games">게임</a><a href="/#apps">앱</a><a href="/news/">소식</a><a href="/contact/">문의</a></nav><div class="langs"><a class="lang" href="/en/" hreflang="en" lang="en">English</a></div>
 </div></header>
-
-<main id="main">
-  <section class="wrap hero">
-    <div>
-      <p class="label">PlayCode365</p>
-      <h1>게임과 앱을<br>만듭니다.</h1>
-      <p class="intro">핫샷 라이더, 광고없는 라이어게임과 가계부 앱 머플을 만들었습니다. 기획부터 출시, 이후 업데이트까지 직접 합니다.</p>
+  <h1 class="vh">PlayCode365 모바일 게임과 앱</h1>
+  <div class="land"><div class="wrap land-row">
+    <h2 class="d name">핫샷 라이더</h2>
+    <div class="acts">
+      <a class="btn btn-white" href="https://apps.apple.com/app/id6817649203" rel="noopener">App Store에서 받기</a>
+      <a class="btn btn-line" href="/delivery-survival/">게임 살펴보기</a>
+      <button class="toggle" type="button" data-pause="영상 멈추기" data-play="영상 재생" aria-label="영상 멈추기"></button>
     </div>
-    <ul class="icons">
-      <li><a href="/delivery-survival/"><img src="/media/delivery-survival/icon.png" width="256" height="256" alt=""><span>핫샷 라이더</span></a></li>
-      <li><a href="/imposters/"><img src="/media/imposters/icon.png" width="256" height="256" alt=""><span>광고없는 라이어게임</span></a></li>
-      <li><a href="https://playcode365.com/mupple/"><img src="/assets/custom/mupple-icon.png" width="256" height="256" alt=""><span>머플</span></a></li>
+  </div></div>
+</div>
+
+<main id="games" tabindex="-1">
+  <section class="modes" aria-label="핫샷 라이더의 모드와 맵">
+    <ul class="wrap">
+      <li><img src="/media/delivery-survival/ko-1.webp" width="1600" height="736" alt="핫샷 라이더 터치다운 경기 화면" loading="lazy" decoding="async"><h3>터치다운</h3><p>가방을 쌓아 상대 진영까지, 4 대 4 팀 대결</p></li>
+      <li><img src="/media/delivery-survival/ko-2.webp" width="1600" height="736" alt="핫샷 라이더에서 피자 로켓을 쏘는 화면" loading="lazy" decoding="async"><h3>음식이 무기</h3><p>피자 로켓부터 콜라 폭탄까지 다섯 가지 총</p></li>
+      <li><img src="/media/delivery-survival/ko-4.webp" width="1600" height="736" alt="핫샷 라이더 베네치아 맵 화면" loading="lazy" decoding="async"><h3>세계 7개 맵</h3><p>서울, 뉴욕, 베네치아를 달리는 8인 대전</p></li>
     </ul>
   </section>
 
-  <section class="wrap sec" aria-labelledby="h-what">
-    <h2 id="h-what" class="sec-h"><span>01</span>하는 일</h2>
-    <div>
-      <div class="what">
-        <div>
-          <h3>게임</h3>
-          <p>규칙은 단순하게, 손맛은 깊게. 짧은 시간에도 꺼내 들 수 있는 모바일 게임을 만듭니다.</p>
-        </div>
-        <div>
-          <h3>앱</h3>
-          <p>생활에 필요한 일을 덜어 주는 앱을 만듭니다. 첫 앱은 부부와 가족이 함께 쓰는 가계부 머플입니다.</p>
-        </div>
+  <div class="pair">
+    <section class="half imp">
+      <h2 class="d name">광고없는<br>라이어게임</h2>
+      <p>휴대폰 한 대로, 모인 자리에서 바로 시작해요.</p>
+      <div class="acts">
+        <a class="btn btn-primary" href="https://apps.apple.com/app/id6754879936" rel="noopener">App Store에서 받기</a>
+        <a class="btn btn-line" href="/imposters/">게임 살펴보기</a>
       </div>
-    </div>
-  </section>
-
-  <section class="wrap sec" id="games" aria-labelledby="h-works">
-    <h2 id="h-works" class="sec-h"><span>02</span>만든 것</h2>
-    <div>
-      <div class="works-group">
-        <h3>게임</h3>
-        <ul class="works">
-<li class="pcs-game pcs-game-has-icon" data-status="released"><a href="/delivery-survival/">
-<span class="pcs-game-art" aria-hidden="true"><img src="/media/delivery-survival/icon.png" alt="" loading="lazy" decoding="async" width="256" height="256"></span>
-<span class="pcs-game-text"><span class="pcs-game-status">출시</span><strong class="pcs-game-name">핫샷 라이더: 배달 전투 레이싱</strong><span class="pcs-game-sub">도시를 달리는 배달 레이싱</span><span class="pcs-game-meta">iPhone · iPad</span></span>
-</a></li>
-<li class="pcs-game pcs-game-has-icon" data-status="released"><a href="/imposters/">
-<span class="pcs-game-art" aria-hidden="true"><img src="/media/imposters/icon.png" alt="" loading="lazy" decoding="async" width="256" height="256"></span>
-<span class="pcs-game-text"><span class="pcs-game-status">출시</span><strong class="pcs-game-name">광고없는 라이어게임</strong><span class="pcs-game-sub">핸드폰 한 개로 광고없이 즐기세요!</span><span class="pcs-game-meta">iPhone · iPad</span></span>
-</a></li>
-        </ul>
+      <img class="phone" src="/media/imposters/ko-1.webp" width="720" height="1564" alt="광고없는 라이어게임 시작 화면" loading="lazy" decoding="async">
+      <img class="kid" src="/media/imposters/cutout.webp" width="406" height="598" alt="" loading="lazy" decoding="async">
+    </section>
+    <section class="half mup" id="apps">
+      <h2 class="d name">머플</h2>
+      <p>부부와 가족이 함께 쓰는 가계부·자산관리 앱</p>
+      <div class="acts">
+        <a class="btn btn-white" href="https://apps.apple.com/app/id6833055435" rel="noopener">App Store에서 받기</a>
+        <a class="btn btn-line" href="https://playcode365.com/mupple/">앱 살펴보기</a>
       </div>
-      <div class="works-group">
-        <h3>앱</h3>
-        <ul class="works">
-          <li class="pcs-game" data-status="released"><a href="https://playcode365.com/mupple/">
-            <span class="pcs-game-art" aria-hidden="true"><img src="/assets/custom/mupple-icon.png" width="256" height="256" alt="" loading="lazy" decoding="async"></span>
-            <span class="pcs-game-text"><span class="pcs-game-status">출시</span><strong class="pcs-game-name">머플</strong><span class="pcs-game-sub">맞벌이·신혼부부를 위한 공동 가계부·자산관리 앱</span><span class="pcs-game-meta">iPhone · iPad · Mac</span></span>
-          </a></li>
-        </ul>
+      <div class="phones">
+        <img class="phone" src="/assets/custom/screen-home.webp" alt="머플 홈 화면" loading="lazy" decoding="async" width="600" height="1304">
+        <img class="phone" src="/assets/custom/screen-insights.webp" alt="머플 분석 화면" loading="lazy" decoding="async" width="600" height="1304">
       </div>
-    </div>
-  </section>
+    </section>
+  </div>
 
-  <section class="wrap sec" aria-labelledby="h-values">
-    <h2 id="h-values" class="sec-h"><span>03</span>우리가 지키는 것</h2>
-    <ol class="values">
-      <li><div><strong>작고 튼튼하게</strong><p>출시한 서비스를 오래 운영할 수 있도록 만듭니다.</p></div></li>
-      <li><div><strong>꼭 필요한 정보만</strong><p>무엇을 왜 수집하는지 서비스마다 공개합니다.</p></div></li>
-      <li><div><strong>의견에는 업데이트로</strong><p>이용자의 목소리에 귀 기울이고, 업데이트로 답합니다.</p></div></li>
-    </ol>
-  </section>
-
-  <section class="wrap sec contact" aria-labelledby="h-contact">
-    <h2 id="h-contact" class="sec-h"><span>04</span>문의</h2>
-    <div>
-      <p>게임이나 앱 이용 중 궁금한 점, 제안이 있으면 보내 주세요.</p>
-      <a class="btn" href="/contact/">문의하기</a>
-    </div>
+  <section class="wrap home-news" aria-labelledby="h-news">
+    <h2 id="h-news" class="sec-title">소식</h2>
+    <ul>
+<li><a class="news-link" href="/news/#news_my9hjwox02f4a0b1a2"><time datetime="2026-12-30">2026-12-30</time><span><strong>핫샷 라이더 2.2.0 출시</strong>4 대 4 팀 대결, 새 모드 터치다운이 나왔어요. 떨어지는 배달 가방을 주워 상대 진영까지 달리면 득점! 배달 대전을 세 판 하면 열려요.</span></a></li>
+    </ul>
   </section>
 </main>
 
 <footer class="foot"><div class="wrap foot-grid">
-<div class="foot-brand"><a class="brand" href="/"><img class="logo" src="/assets/brand/icon-192.png" width="32" height="32" alt=""><span>PlayCode365</span></a><p>게임과 앱을 만듭니다.</p></div>
-<nav aria-labelledby="fg-h"><h2 id="fg-h">게임</h2><ul><li><a href="/delivery-survival/">핫샷 라이더: 배달 전투 레이싱</a></li><li><a href="/imposters/">광고없는 라이어게임</a></li></ul></nav><nav aria-labelledby="fs-h"><h2 id="fs-h">스튜디오</h2><ul><li><a href="/about/">소개</a></li><li><a href="/news/">소식</a></li><li><a href="/contact/">문의</a></li></ul></nav><section class="biz" aria-labelledby="biz-h"><h2 id="biz-h">사업자 정보</h2><dl><div><dt>상호</dt><dd>playcode365</dd></div><div><dt>대표</dt><dd>김민성</dd></div><div><dt>사업자등록번호</dt><dd>169-09-03459 <a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=1690903459" rel="noopener">사업자정보 확인</a></dd></div><div><dt>주소</dt><dd>서울특별시 금천구 한내로 62</dd></div><div><dt>고객센터</dt><dd><a href="mailto:dev@playcode365.com">dev@playcode365.com</a></dd></div><div><dt>전화</dt><dd><a href="tel:01045519035">010-4551-9035</a></dd></div><div><dt>개인정보 보호책임자</dt><dd>김민성 (dev@playcode365.com)</dd></div></dl></section>
+<div class="foot-brand"><a class="brand" href="/"><img class="logo" src="/assets/brand/icon-192.png" width="32" height="32" alt=""><span>PlayCode365</span></a></div>
+<nav aria-labelledby="fg-h"><h2 id="fg-h">게임</h2><ul><li><a href="/delivery-survival/">핫샷 라이더</a></li><li><a href="/imposters/">광고없는 라이어게임</a></li></ul></nav><nav aria-labelledby="fa-h"><h2 id="fa-h">앱</h2><ul><li><a href="https://playcode365.com/mupple/">머플</a></li></ul></nav><nav aria-labelledby="fs-h"><h2 id="fs-h">스튜디오</h2><ul><li><a href="/about/">소개</a></li><li><a href="/news/">소식</a></li><li><a href="/contact/">문의</a></li></ul></nav><section class="biz" aria-labelledby="biz-h"><h2 id="biz-h">사업자 정보</h2><dl><div><dt>상호</dt><dd>playcode365</dd></div><div><dt>대표</dt><dd>김민성</dd></div><div><dt>사업자등록번호</dt><dd>169-09-03459 <a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=1690903459" rel="noopener">사업자정보 확인</a></dd></div><div><dt>주소</dt><dd>서울특별시 금천구 한내로 62</dd></div><div><dt>고객센터</dt><dd><a href="mailto:dev@playcode365.com">dev@playcode365.com</a></dd></div><div><dt>전화</dt><dd><a href="tel:01045519035">010-4551-9035</a></dd></div><div><dt>개인정보 보호책임자</dt><dd>김민성 (dev@playcode365.com)</dd></div></dl></section>
 </div><div class="wrap foot-bottom"><small>© 2026 playcode365</small></div></footer>
 </body>
 </html>

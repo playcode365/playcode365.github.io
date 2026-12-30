@@ -1,0 +1,84 @@
+/* 첫 화면(토끼 눈 → 게임 영상)과 홈·소개 페이지에만 쓰는 스타일. 글꼴·색·머리말·꼬리말은 사이트 공통(/assets/site.css). */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.d { font-family: var(--display); font-weight: 400; line-height: 1.06; letter-spacing: -.015em; margin: 0; }
+
+/* ── 첫 화면 ───────────────────────────────────────────── */
+.stage { position: relative; height: 100vh; height: 100svh; min-height: 520px; overflow: hidden; background: var(--sea); color: var(--ink); }
+.stage video, .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.stage video { object-fit: cover; visibility: hidden; }
+.stage.drawn video, .stage.in video { visibility: visible; }
+.stage::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .5s; background: linear-gradient(180deg, rgba(43, 8, 16, .5), transparent 22%, transparent 58%, rgba(43, 8, 16, .72)); }
+.stage.in::after { opacity: 1; }
+.stage .top { position: relative; z-index: 3; transition: opacity .25s; }
+.stage.zoom .top:not(:focus-within) { opacity: 0; }
+.stage.in { color: #fff; }
+.land { position: absolute; inset: auto 0 0; z-index: 3; padding-bottom: 48px; visibility: hidden; opacity: 0; transition: opacity .5s, visibility .5s; }
+.stage.in .land { visibility: visible; opacity: 1; }
+.land-row { display: flex; align-items: end; gap: 32px; flex-wrap: wrap; }
+.land-row > :first-child { flex: 1 1 420px; }
+.name { font-size: clamp(2.6rem, 5.6vw, 5rem); }
+.acts { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn-white { background: #fff; color: var(--ink); }
+.btn-line { background: transparent; color: inherit; box-shadow: inset 0 0 0 3px currentColor; }
+.toggle { all: unset; cursor: pointer; box-sizing: border-box; width: 58px; height: 58px; border-radius: 16px; box-shadow: inset 0 0 0 3px #fff; display: grid; place-items: center; }
+.toggle::before { content: ""; width: 16px; height: 18px; border-inline: 5px solid #fff; box-sizing: border-box; }
+.toggle.paused::before { width: 0; height: 0; border: 0; border-left: 17px solid #fff; border-block: 10px solid transparent; margin-left: 4px; }
+.toggle:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+/* ── 만든 것 ───────────────────────────────────────────── */
+.modes { background: var(--ink); color: #fff; padding-block: 72px; }
+.modes ul { list-style: none; margin-block: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.modes img { display: block; width: 100%; border-radius: 18px; }
+.modes h3 { font-size: 1.3rem; font-weight: 800; margin: 16px 0 0; }
+.modes p { color: #f0d9d5; margin: 0; }
+.pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.half { position: relative; overflow: hidden; display: flex; flex-direction: column; min-height: 760px; padding: 72px clamp(24px, 5vw, 80px) 0; }
+.pair > :first-child { padding-left: max(24px, 50vw - 620px); }
+.pair > :last-child { padding-right: max(24px, 50vw - 620px); }
+.half .name { font-size: clamp(2.2rem, 4vw, 3.7rem); }
+.half p { font-size: 1.15rem; font-weight: 600; margin: 14px 0 0; max-width: 26ch; }
+.half .acts { margin-top: 26px; }
+.phone { display: block; position: relative; width: min(52%, 290px); margin-top: auto; border: 8px solid var(--ink); border-bottom: 0; border-radius: 34px 34px 0 0; }
+.imp { background: var(--rain); }
+.imp .btn-line { color: var(--ink); }
+.imp .phone { margin-top: 56px; }
+.imp .kid { position: absolute; right: 4%; bottom: -3%; width: min(46%, 330px); }
+.mup { background: #141a3a; color: #fff; }
+.mup .btn-white { background: #ffd9a0; color: #141a3a; }
+.mup .phones { display: flex; gap: 18px; justify-content: center; align-items: flex-start; margin: auto 0 -60px; padding-top: 56px; }
+.mup .phone { width: 46%; margin: 0; border-color: #2c3566; }
+.mup .phone + .phone { margin-top: 72px; }
+
+/* ── 소식 ──────────────────────────────────────────────── */
+.home-news { padding-block: 96px; }
+.home-news ul { list-style: none; margin: 0; padding: 0; }
+.news-link { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 24px; align-items: baseline; padding-block: 28px; border-bottom: 3px solid var(--ink); color: inherit; text-decoration: none; }
+.news-link time { font-weight: 600; font-variant-numeric: tabular-nums; }
+.news-link strong { display: block; font-size: 1.4rem; font-weight: 800; }
+.news-link:hover strong { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 5px; }
+
+/* ── 소개 페이지 ───────────────────────────────────────── */
+.works { list-style: none; margin: 0; padding: 0; }
+.works a { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 4px 28px; align-items: center; padding-block: 28px; border-top: 3px solid var(--ink); color: inherit; text-decoration: none; }
+.works li:last-child a { border-bottom: 3px solid var(--ink); }
+.works img { display: block; width: 104px; height: 104px; border-radius: 24px; }
+.works strong { display: block; font-size: 1.5rem; font-weight: 800; }
+.works a:hover strong { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 5px; }
+.values { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 40px; }
+.values h3 { font-size: 1.3rem; font-weight: 800; margin-bottom: 6px; }
+.values p { margin: 0; }
+
+@media (max-width: 820px) {
+  .land { padding-bottom: 32px; }
+  .land-row { gap: 20px; }
+  .land-row > :first-child { flex-basis: 100%; }
+  .modes { padding-block: 56px; }
+  .modes ul, .pair, .values { grid-template-columns: minmax(0, 1fr); }
+  .modes ul { gap: 32px; }
+  .half, .pair > :first-child, .pair > :last-child { min-height: 0; padding: 56px 20px 0; }
+  .imp { min-height: 700px; }
+  .home-news { padding-block: 72px; }
+  .news-link { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .works a { grid-template-columns: 76px minmax(0, 1fr); gap: 4px 20px; }
+  .works img { width: 76px; height: 76px; border-radius: 18px; }
+}

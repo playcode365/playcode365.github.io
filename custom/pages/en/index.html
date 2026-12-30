@@ -3,101 +3,87 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
-<title>PlayCode365 — We make games and apps</title>
-<meta name="description" content="PlayCode365 is a small studio making mobile games and apps, including Hotshot Rider, Ad-Free Imposters and Mupple.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
+<title>PlayCode365 | Studio behind Hotshot Rider, Ad-Free Imposters and Mupple</title>
+<meta name="description" content="Official site of PlayCode365, a small studio making mobile games and apps: the delivery battle racer Hotshot Rider, Ad-Free Imposters and the couples budget app Mupple.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PlayCode365">
-<meta property="og:title" content="PlayCode365 — We make games and apps">
-<meta property="og:description" content="We made Hotshot Rider, Ad-Free Imposters and the budget app Mupple. We plan, build, ship and keep updating them ourselves.">
+<meta property="og:title" content="PlayCode365 | Studio behind Hotshot Rider, Ad-Free Imposters and Mupple">
+<meta property="og:description" content="Official site of PlayCode365, a small studio making mobile games and apps: the delivery battle racer Hotshot Rider, Ad-Free Imposters and the couples budget app Mupple.">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://playcode365.com/en/">
-<meta property="og:image" content="https://playcode365.com/assets/brand/playcode-logo.png">
-<meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141416" media="(prefers-color-scheme: dark)">
+<meta property="og:image" content="https://playcode365.com/assets/custom/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PlayCode365 | Studio behind Hotshot Rider, Ad-Free Imposters and Mupple">
+<meta name="twitter:description" content="Official site of PlayCode365, a small studio making mobile games and apps: the delivery battle racer Hotshot Rider, Ad-Free Imposters and the couples budget app Mupple.">
+<meta name="twitter:image" content="https://playcode365.com/assets/custom/og.jpg">
+<meta name="theme-color" content="#2fd9cf">
 <!-- pcs:head -->
-<link rel="stylesheet" href="/assets/custom/company.css">
+<link rel="preload" href="/assets/custom/bunny.webp" as="image">
+<!-- pcs:styles -->
+<link rel="stylesheet" href="/assets/custom/home.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://playcode365.com/#organization","name":"PlayCode365","url":"https://playcode365.com/","logo":"https://playcode365.com/assets/brand/icon-512.png","email":"dev@playcode365.com"},{"@type":"WebSite","@id":"https://playcode365.com/en/#website","name":"PlayCode365","url":"https://playcode365.com/en/","inLanguage":"en","publisher":{"@id":"https://playcode365.com/#organization"}},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Hotshot Rider","url":"https://playcode365.com/en/delivery-survival/"},{"@type":"ListItem","position":2,"name":"Ad-Free Imposters","url":"https://playcode365.com/en/imposters/"},{"@type":"ListItem","position":3,"name":"Mupple","url":"https://playcode365.com/mupple/"}]}]}</script>
+<script src="/assets/custom/home.js" defer></script>
+<noscript><link rel="stylesheet" href="/assets/custom/nojs.css"></noscript>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="head"><div class="wrap head-in">
-  <a class="mark" href="/en/"><img src="/assets/brand/icon-192.png" width="28" height="28" alt="">PlayCode365</a>
-  <nav class="menu" aria-label="Main menu">
-    <a href="#games">Work</a>
-    <a href="/en/about/">About</a>
-    <a href="/en/news/">News</a>
-    <a href="/en/contact/">Contact</a>
-    <a class="lang" href="/" hreflang="ko" lang="ko">한국어</a>
-  </nav>
-</div></header>
-
-<main id="main">
-  <section class="wrap hero">
-    <div>
-      <p class="label">PlayCode365</p>
-      <h1>We make<br>games and apps.</h1>
-      <p class="intro">We made Hotshot Rider, Ad-Free Imposters and the budget app Mupple. We plan, build, ship and keep updating them ourselves.</p>
+<a class="skip" href="#games">Skip to content</a>
+<div class="stage">
+  <video muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+  <canvas aria-hidden="true"></canvas>
+<!-- pcs:header -->
+  <h1 class="vh">PlayCode365 mobile games and apps</h1>
+  <div class="land"><div class="wrap land-row">
+    <h2 class="d name">Hotshot Rider</h2>
+    <div class="acts">
+      <a class="btn btn-white" href="https://apps.apple.com/app/id6817649203" rel="noopener">Get it on the App Store</a>
+      <a class="btn btn-line" href="/en/delivery-survival/">See the game</a>
+      <button class="toggle" type="button" data-pause="Pause video" data-play="Play video" aria-label="Pause video"></button>
     </div>
-    <ul class="icons">
-      <li><a href="/en/delivery-survival/"><img src="/media/delivery-survival/icon.png" width="256" height="256" alt=""><span>Hotshot Rider</span></a></li>
-      <li><a href="/en/imposters/"><img src="/media/imposters/icon.png" width="256" height="256" alt=""><span>Ad-Free Imposters</span></a></li>
-      <li><a href="https://playcode365.com/mupple/"><img src="/assets/custom/mupple-icon.png" width="256" height="256" alt=""><span>Mupple</span></a></li>
+  </div></div>
+</div>
+
+<main id="games" tabindex="-1">
+  <section class="modes" aria-label="Modes and maps in Hotshot Rider">
+    <ul class="wrap">
+      <li><img src="/media/delivery-survival/en-1.webp" width="1600" height="736" alt="A Touchdown match in Hotshot Rider" loading="lazy" decoding="async"><h3>Touchdown</h3><p>Stack the bags and ride them into the red zone, 4 vs 4</p></li>
+      <li><img src="/media/delivery-survival/en-2.webp" width="1600" height="736" alt="Firing a food gun in Hotshot Rider" loading="lazy" decoding="async"><h3>Food is your weapon</h3><p>Five food guns, from pizza rockets to cola bombs</p></li>
+      <li><img src="/media/delivery-survival/en-4.webp" width="1600" height="736" alt="The Venice map in Hotshot Rider" loading="lazy" decoding="async"><h3>Seven maps</h3><p>Eight riders racing across Seoul, New York and Venice</p></li>
     </ul>
   </section>
 
-  <section class="wrap sec" aria-labelledby="h-what">
-    <h2 id="h-what" class="sec-h"><span>01</span>What we do</h2>
-    <div>
-      <div class="what">
-        <div>
-          <h3>Games</h3>
-          <p>Simple rules, satisfying feel. Mobile games you can pick up even in a short break.</p>
-        </div>
-        <div>
-          <h3>Apps</h3>
-          <p>Apps that take a chore off your hands. Our first is Mupple, a budget app couples and families keep together.</p>
-        </div>
+  <div class="pair">
+    <section class="half imp">
+      <h2 class="d name">Ad-Free<br>Imposters</h2>
+      <p>One phone is all your group needs to start.</p>
+      <div class="acts">
+        <a class="btn btn-primary" href="https://apps.apple.com/app/id6754879936" rel="noopener">Get it on the App Store</a>
+        <a class="btn btn-line" href="/en/imposters/">See the game</a>
       </div>
-    </div>
-  </section>
-
-  <section class="wrap sec" id="games" aria-labelledby="h-works">
-    <h2 id="h-works" class="sec-h"><span>02</span>Work</h2>
-    <div>
-      <div class="works-group">
-        <h3>Games</h3>
-        <ul class="works">
-<!-- pcs:games -->
-        </ul>
+      <img class="phone" src="/media/imposters/en-1.webp" width="720" height="1564" alt="Setup screen of Ad-Free Imposters" loading="lazy" decoding="async">
+      <img class="kid" src="/media/imposters/cutout.webp" width="406" height="598" alt="" loading="lazy" decoding="async">
+    </section>
+    <section class="half mup" id="apps">
+      <h2 class="d name">Mupple</h2>
+      <p>A shared budget and net-worth app for couples and families</p>
+      <div class="acts">
+        <a class="btn btn-white" href="https://apps.apple.com/app/id6833055435" rel="noopener">Get it on the App Store</a>
+        <a class="btn btn-line" href="https://playcode365.com/mupple/">See the app</a>
       </div>
-      <div class="works-group">
-        <h3>Apps</h3>
-        <ul class="works">
-          <li class="pcs-game" data-status="released"><a href="https://playcode365.com/mupple/">
-            <span class="pcs-game-art" aria-hidden="true"><img src="/assets/custom/mupple-icon.png" width="256" height="256" alt="" loading="lazy" decoding="async"></span>
-            <span class="pcs-game-text"><span class="pcs-game-status">Out now</span><strong class="pcs-game-name">Mupple</strong><span class="pcs-game-sub">A shared budget and net-worth app for couples</span><span class="pcs-game-meta">iPhone · iPad · Mac</span></span>
-          </a></li>
-        </ul>
+      <div class="phones">
+        <img class="phone" src="/assets/custom/screen-home.webp" alt="Mupple home screen" loading="lazy" decoding="async" width="600" height="1304">
+        <img class="phone" src="/assets/custom/screen-insights.webp" alt="Mupple insights screen" loading="lazy" decoding="async" width="600" height="1304">
       </div>
-    </div>
-  </section>
+    </section>
+  </div>
 
-  <section class="wrap sec" aria-labelledby="h-values">
-    <h2 id="h-values" class="sec-h"><span>03</span>What we hold to</h2>
-    <ol class="values">
-      <li><div><strong>Small and sturdy</strong><p>We build so that what we ship can be looked after for a long time.</p></div></li>
-      <li><div><strong>Only what we need</strong><p>For every product, we publish what we collect and why.</p></div></li>
-      <li><div><strong>Answering with updates</strong><p>We listen to the people who use our work, and answer with updates.</p></div></li>
-    </ol>
-  </section>
-
-  <section class="wrap sec contact" aria-labelledby="h-contact">
-    <h2 id="h-contact" class="sec-h"><span>04</span>Contact</h2>
-    <div>
-      <p>Questions or ideas about our games and apps are always welcome.</p>
-      <a class="btn" href="/en/contact/">Contact us</a>
-    </div>
+  <section class="wrap home-news" aria-labelledby="h-news">
+    <h2 id="h-news" class="sec-title">News</h2>
+    <ul>
+<!-- pcs:news -->
+    </ul>
   </section>
 </main>
 
